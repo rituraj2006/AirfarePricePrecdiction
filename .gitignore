@@ -2,5 +2,6 @@
 __pycache__/
 *.pyc
 models/*.joblib
+!models/best_airfare_model.joblib
 .ipynb_checkpoints/
 data/*.csv
