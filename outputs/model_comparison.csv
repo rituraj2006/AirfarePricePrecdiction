@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2,Train_Time_Sec
+XGBoost,1508.98,2803.23,0.9848,4.79
+Random Forest,1287.9,2821.98,0.9846,29.1
+LightGBM,2018.39,3465.3,0.9767,2.29
+Ridge Regression,4500.7,6814.93,0.9099,0.88
